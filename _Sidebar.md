@@ -1,19 +1,17 @@
-## PyChess Wiki
+## PyChess
 
-- [Home](Home)
-- [Getting Started](Getting-Started)
+- [[Start](https://github.com/RAJ0793/PyChess/wiki/_Sidebar/Start)](Start)
+- [[Introduction](https://github.com/RAJ0793/PyChess/wiki/_Sidebar/Introduction)](Introduction)
 
-### Developer Documentation
-- [Developer Overview](Developer-Documentation)
-- [Architecture](Architecture-Overview)
-- [Development Environment](Development-Environment)
-- [Python](Python-Development)
-- [C++](Cpp-Integration)
-- [Rust](Rust-Integration)
-- [Testing & Debugging](Testing-and-Debugging)
-- [Build & Release](Build-and-Release)
+## Documentation
 
-### Engine Documentation
-- [Jarvis Overview](Jarvis-Overview)
-- [UCI Integration](UCI-Integration)
-- [PCP Research](PCP-Research)
+- [[Developer](https://github.com/RAJ0793/PyChess/wiki/_Sidebar/Developer)](Developer)
+- [[Engines](https://github.com/RAJ0793/PyChess/wiki/_Sidebar/Engines)](Engines)
+
+## Community
+
+- [[Contributors](https://github.com/RAJ0793/PyChess/wiki/_Sidebar/Contributors)](Contributors)
+
+---
+
+[[PyChess Repository](https://github.com/RAJ0793/PyChess)](https://github.com/RAJ0793/PyChess)

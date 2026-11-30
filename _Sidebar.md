@@ -1,20 +1,19 @@
-<html>
-<body>
-<!--StartFragment--><h1><span>Developer</span></h1><h2><span>1. Overview</span></h2><p><span>This page describes the development approach and technical areas of PyChess.</span></p><p><span>PyChess is developed with an emphasis on modularity, maintainability, testing, and research-oriented development.</span></p><p><span>The project uses Python as its primary development language and investigates additional technologies for specific engineering requirements.</span></p><h2><span>2. Development Languages</span></h2><h3><span>Python</span></h3><p><span>Python is the primary language used in the project's development.</span></p><p><span>It is suitable for application logic, chess-related functionality, engine orchestration, data processing, and machine-learning experimentation.</span></p><p><span>Python also provides access to a broad ecosystem of scientific and software-development libraries.</span></p><h3><span>C++</span></h3><p><span>C++ is part of the project's planned native-development direction.</span></p><p><span>It is being considered for performance-sensitive components, including native computation and inference-related functionality.</span></p><p><span>Its use should be supported by profiling and clear interface definitions.</span></p><h3><span>Rust</span></h3><p><span>Rust is part of the project's planned systems-level development direction.</span></p><p><span>It may be used where memory safety, explicit ownership, and systems-level performance are useful.</span></p><p><span>The integration of additional languages should remain justified by actual engineering requirements.</span></p><h2><span>3. Technologies and Libraries</span></h2><p><span>The project has used or explored the following technologies:</span></p>
-Technology | Development Area
--- | --
-Python | Primary development language
-python-chess | Chess functionality and engine communication
-NumPy | Numerical computation
-Numba | JIT compilation
-Optuna | Optimization experiments
-PyTorch | Neural-network research
-ONNX Runtime | Model inference
-Safetensors | Model-weight serialization
-PySide6 | Graphical user-interface development
-Pygame | Graphical and interactive functionality
-pytest | Automated testing
+## PyChess Wiki
 
-<p><span>The presence of a technology in this list does not mean that every subsystem depends on it.</span></p><h2><span>4. Architecture Principles</span></h2><h3><span>Modularity</span></h3><p><span>Each subsystem should have a clear responsibility.</span></p><p><span>For example, chess evaluation should not depend directly on graphical-interface code.</span></p><h3><span>Separation of Concerns</span></h3><p><span>Application management, chess logic, engine execution, and research functionality should remain distinct architectural areas.</span></p><h3><span>Reusability</span></h3><p><span>Common functionality should be designed so that it can be used by multiple components without unnecessary duplication.</span></p><h3><span>Maintainability</span></h3><p><span>Code should be organized, documented, and testable. Changes should avoid introducing unnecessary dependencies between independent modules.</span></p><h2><span>5. Development Areas</span></h2><h3><span>Application Development</span></h3><p><span>This area covers application structure, user-interface functionality, configuration, and application lifecycle management.</span></p><h3><span>Chess Development</span></h3><p><span>This area concerns chess positions, moves, board representation, and integration with chess-related libraries.</span></p><h3><span>Engine Development</span></h3><p><span>This area covers engine communication, evaluation, search integration, and engine management.</span></p><h3><span>Research Development</span></h3><p><span>Research work includes feature extraction, evaluation models, dataset preparation, and experimental analysis.</span></p><h3><span>Performance Engineering</span></h3><p><span>Performance work should begin with measurement.</span></p><p><span>Profiling can help identify slow operations, excessive memory usage, and unnecessary computation before optimization is attempted.</span></p><h2><span>6. Development Environment</span></h2><p><span>The project has previously been developed using Python 3.12.10 on Windows with a dedicated virtual environment named </span><code><span>chessenv</span></code><span>.</span></p><p><span>Development dependencies should be managed separately from production requirements.</span></p><p><span>A virtual environment helps isolate project dependencies and reduces conflicts with other Python applications.</span></p><h2><span>7. Testing</span></h2><p><span>Testing is important for maintaining correctness as the project grows.</span></p><p><span>Relevant testing areas include:</span></p><ul><li><p><span>Unit testing.</span></p></li><li><p><span>Integration testing.</span></p></li><li><p><span>Regression testing.</span></p></li><li><p><span>Engine communication testing.</span></p></li><li><p><span>Evaluation validation.</span></p></li><li><p><span>Performance testing.</span></p></li></ul><p><span>The project has used pytest for automated testing.</span></p><h2><span>8. Development Standards</span></h2><p><span>Developers should:</span></p><ol start="1"><li><p><span>Use clear and consistent naming.</span></p></li><li><p><span>Keep functions focused.</span></p></li><li><p><span>Document public interfaces.</span></p></li><li><p><span>Validate external inputs.</span></p></li><li><p><span>Handle errors explicitly.</span></p></li><li><p><span>Avoid unnecessary dependencies.</span></p></li><li><p><span>Test changes before integration.</span></p></li><li><p><span>Keep experimental functionality identifiable.</span></p></li></ol><h2><span>9. Native Development</span></h2><p><span>Native-language components should have explicit interfaces with the Python application.</span></p><p><span>Those interfaces should define input formats, output formats, error handling, memory ownership, and initialization behavior.</span></p><p><span>Native code should be introduced when it provides a measurable benefit or a necessary capability.</span></p><h2><span>10. Technical Documentation</span></h2><p><span>Technical documentation should describe actual implementation details.</span></p><p><span>Proposed architecture, experimental algorithms, and planned integrations should be identified separately from completed functionality.</span></p><p><span>This helps developers understand the current state of the project without confusing research direction with implemented software.</span></p><p></p><!--EndFragment-->
-</body>
-</html>
+- [Home](Home)
+- [Getting Started](Getting-Started)
+
+### Developer Documentation
+- [Developer Overview](Developer-Documentation)
+- [Architecture](Architecture-Overview)
+- [Development Environment](Development-Environment)
+- [Python](Python-Development)
+- [C++](Cpp-Integration)
+- [Rust](Rust-Integration)
+- [Testing & Debugging](Testing-and-Debugging)
+- [Build & Release](Build-and-Release)
+
+### Engine Documentation
+- [Jarvis Overview](Jarvis-Overview)
+- [UCI Integration](UCI-Integration)
+- [PCP Research](PCP-Research)

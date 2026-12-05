@@ -124,7 +124,7 @@ Feature status should be verified against the corresponding source code and rele
 
 **RAJ0793**
 
-- GitHub: https://github.com/RAJ0793
+- GitHub website: https://raj0793.github.io/PyChess/
 - Repository: https://github.com/RAJ0793/PyChess
 
 For bug reports, technical discussions, and feature proposals, use the repository's GitHub Issues.
